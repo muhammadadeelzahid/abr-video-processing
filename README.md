@@ -14,7 +14,6 @@ This pipeline takes a raw source video and systematically breaks it down into se
   - **YOLOv8**: Detects human presence and total objects.
   - **EasyOCR**: Detects readable text overlays.
   - **Haar Cascades**: Detects prominent faces.
-- **HPC Ready**: Fully parallelized across multi-core CPUs via `concurrent.futures` and accelerated by GPU batch-inference. Designed to run on Slurm clusters.
 
 ## Prerequisites
 
