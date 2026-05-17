@@ -1,0 +1,6 @@
+/input
+/output
+.venv/*
+*.out
+*.log
+__pycache__/

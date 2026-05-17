@@ -1,0 +1,37 @@
+# Semantic ABR Pipeline — Default Configuration
+
+video:
+  name: "hiking"
+  input_path: "input/hiking.mp4"
+  segment_duration: 2       # seconds per DASH segment
+  frame_extraction_fps: 2   # frames per second for feature extraction
+
+representations:
+  - label: "360p"
+    width: 640
+    height: 360
+    bitrate: "800k"
+  - label: "480p"
+    width: 854
+    height: 480
+    bitrate: "1500k"
+  - label: "720p"
+    width: 1280
+    height: 720
+    bitrate: "3000k"
+  - label: "1080p"
+    width: 1920
+    height: 1080
+    bitrate: "6000k"
+
+output:
+  base_dir: "output"
+  metadata_dir: "output/metadata"
+
+quality:
+  reference_resolution: [1920, 1080]   # scale both to this before VMAF
+
+features:
+  scene_detect_threshold: 27.0
+  ocr_confidence_threshold: 0.3
+  yolo_model: "yolov8n.pt"

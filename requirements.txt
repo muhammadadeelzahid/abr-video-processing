@@ -1,0 +1,10 @@
+opencv-contrib-python>=4.8
+numpy>=1.24
+pandas>=2.0
+scikit-image>=0.21
+scenedetect[opencv]>=0.6
+ultralytics>=8.0
+easyocr>=1.7
+mediapipe>=0.10
+pyyaml>=6.0
+tqdm>=4.65
